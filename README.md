@@ -2,7 +2,7 @@
 
 Informe de ventas de Andes Sur (julio–noviembre 2026) que se actualiza solo: se copia el archivo del mes nuevo a una carpeta y se presiona **Actualizar**. No hace falta tocar Power Query.
 
-![Informe con noviembre](capturas/02_informe_con_noviembre.png)
+![Informe con noviembre](02_informe_con_noviembre.png)
 
 ## Problema
 Cada mes alguien agregaba el archivo de ventas a mano y repetía la limpieza. Con doce meses son doce repeticiones y doce oportunidades de error.
@@ -18,24 +18,25 @@ Cada mes alguien agregaba el archivo de ventas a mano y repetía la limpieza. Co
 | Julio–octubre | 120 | 22.165.660 |
 | Con noviembre | 150 | 26.768.830 |
 
-## Estructura del repositorio
-```
-├── Andes_Sur_Tema3.pbix   Informe de Power BI
-├── datos/                 CSV mensuales (julio a noviembre 2026)
-└── capturas/              Pantallazos del proceso
-```
+## Archivos del repositorio
+| Archivo | Contenido |
+|---|---|
+| `Andes_Sur_Tema3.pbix` | Informe de Power BI |
+| `ventas_2026_07.csv` a `ventas_2026_11.csv` | Datos mensuales (julio a noviembre 2026) |
+| `01_...png` a `04_...png` | Pantallazos del proceso |
 
 ## Cómo usarlo
-1. Abre `Andes_Sur_Tema3.pbix` en Power BI Desktop.
-2. Inicio › Transformar datos › Editar parámetros: escribe la ruta de tu carpeta con los CSV (sin comillas).
-3. Presiona **Actualizar**.
+1. Descarga el `.pbix` y los CSV, y guárdalos juntos en una carpeta.
+2. Abre `Andes_Sur_Tema3.pbix` en Power BI Desktop.
+3. Inicio › Transformar datos › Editar parámetros: escribe la ruta de tu carpeta con los CSV (sin comillas).
+4. Presiona **Actualizar**.
 
 > Las consultas auxiliares (`Archivo de ejemplo`, `Transformar archivo`) guardan la ruta original de los archivos. Si cambias la carpeta de lugar, también hay que corregirlas.
 
 ## Error de ruta (DataSource.NotFound)
 Cuando la carpeta no existe en la ruta indicada, Power BI muestra `DataSource.NotFound`. El mensaje dice qué ruta buscó. Se corrige en un solo lugar, el parámetro.
 
-![Error de ruta](capturas/04_error_datasource_notfound.png)
+![Error de ruta](04_error_datasource_notfound.png)
 
 ## Aprendizajes
 - Un error `DataSource.NotFound` casi siempre es una ruta que cambió.
