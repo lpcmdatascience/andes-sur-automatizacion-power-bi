@@ -20,9 +20,9 @@ Cada mes alguien agregaba el archivo de ventas a mano y repetía la limpieza. Co
 
 ## Estructura del repositorio
 ```
-Andes_Sur_Tema3.pbix   Informe de Power BI
-datos/                 CSV mensuales (julio a noviembre 2026)
-capturas/              Pantallazos del proceso
+├── Andes_Sur_Tema3.pbix   Informe de Power BI
+├── datos/                 CSV mensuales (julio a noviembre 2026)
+└── capturas/              Pantallazos del proceso
 ```
 
 ## Cómo usarlo
